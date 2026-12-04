@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epi"
+version = "1.0.0"
+description = "Evaluation and diagnosis of a YOLO11 PPE detector (helmets and vests)"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics==8.4.60",
+    "roboflow",
+    "transformers",
+    "scikit-learn",
+    "numpy>=2",
+    "pandas",
+    "matplotlib",
+    "pillow",
+    "pyyaml",
+    "opencv-python-headless",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]

@@ -1,0 +1,16 @@
+set,class,precision,recall,mAP50,mAP50-95
+validation,helmet_on,0.89,0.861,0.881,0.614
+validation,helmet_off,0.897,0.864,0.919,0.661
+validation,vest_on,0.931,0.888,0.945,0.642
+validation,vest_off,0.876,0.82,0.886,0.555
+validation,ALL,0.899,0.858,0.908,0.618
+test (507 img),helmet_on,0.94,0.901,0.933,0.655
+test (507 img),helmet_off,0.883,0.86,0.906,0.646
+test (507 img),vest_on,0.926,0.851,0.936,0.632
+test (507 img),vest_off,0.841,0.851,0.868,0.538
+test (507 img),ALL,0.897,0.866,0.911,0.618
+test without near-duplicates (385 img),helmet_on,0.935,0.887,0.917,0.63
+test without near-duplicates (385 img),helmet_off,0.877,0.855,0.898,0.637
+test without near-duplicates (385 img),vest_on,0.915,0.822,0.92,0.602
+test without near-duplicates (385 img),vest_off,0.82,0.869,0.859,0.525
+test without near-duplicates (385 img),ALL,0.887,0.858,0.898,0.599

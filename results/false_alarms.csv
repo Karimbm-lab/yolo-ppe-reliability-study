@@ -1,0 +1,6 @@
+predicted_class,different box,duplicate,wrong class,nothing labelled there,total
+helmet_off,30,1,10,13,54
+helmet_on,191,5,104,72,372
+vest_off,21,2,68,50,141
+vest_on,23,23,8,27,81
+ALL,265,31,190,162,648

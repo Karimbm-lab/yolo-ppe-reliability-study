@@ -1,0 +1,12 @@
+# Versions used for the evaluation (Google Colab, Tesla T4, Python 3.13).
+# torch 2.14.1+cu130 comes with Colab.
+ultralytics==8.4.60
+roboflow
+transformers
+scikit-learn
+numpy>=2
+pandas
+matplotlib
+pillow
+pyyaml
+opencv-python-headless

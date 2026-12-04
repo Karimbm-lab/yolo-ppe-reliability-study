@@ -1,0 +1,13 @@
+group,objects,missed,miss_rate_%,missed_classes,description
+10,47,21,44.7,"{'vest_off': 8, 'vest_on': 8}","blurry, bald head, partially hidden"
+9,302,51,16.9,"{'helmet_on': 49, 'vest_off': 1}","white hard hat, hard hat, yellow hard hat"
+0,175,27,15.4,"{'helmet_on': 19, 'helmet_off': 7}","safety glasses, face close-up, ..."
+5,161,16,9.9,"{'helmet_off': 12, 'helmet_on': 2}","safety glasses, bald head, dark jacket"
+8,135,12,8.9,"{'helmet_off': 10, 'vest_off': 1}","dark jacket, dark, face close-up"
+11,183,15,8.2,"{'helmet_on': 12, 'helmet_off': 3}","safety glasses, white hard hat, hard hat"
+3,209,14,6.7,"{'vest_on': 11, 'vest_off': 2}","group of workers, machine or vehicle, boxes and pallets"
+6,216,7,3.2,{'vest_on': 7},"hi-vis jacket, dark jacket, ..."
+1,229,7,3.1,"{'vest_on': 6, 'helmet_off': 1}","outdoor site, group of workers, hi-vis jacket"
+2,301,5,1.7,"{'vest_on': 3, 'vest_off': 2}","forklift driver, boxes and pallets, ..."
+7,306,4,1.3,"{'vest_off': 2, 'vest_on': 1}","boxes and pallets, warehouse, outdoor site"
+4,223,3,1.3,"{'vest_off': 1, 'helmet_off': 1}","safety glasses, forklift driver, ..."

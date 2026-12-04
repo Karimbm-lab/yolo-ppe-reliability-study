@@ -1,0 +1,17 @@
+# Data, runs and weights are not versioned (downloaded or produced by the code)
+work/
+datasets/
+runs/
+*.pt
+*.mp4
+*.avi
+
+# Python / Jupyter
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env

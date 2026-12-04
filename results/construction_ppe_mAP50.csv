@@ -1,0 +1,6 @@
+class,own test (strict),Construction-PPE 640,Construction-PPE 1280,source (291 img),ultralytics (699 img)
+helmet_on,0.917,0.611,0.77,0.428,0.852
+helmet_off,0.898,0.457,0.616,0.173,0.867
+vest_on,0.92,0.825,0.925,0.706,0.979
+vest_off,0.859,0.623,0.697,0.283,0.876
+ALL,0.898,0.629,0.752,0.398,0.894

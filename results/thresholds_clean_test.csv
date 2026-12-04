@@ -1,0 +1,5 @@
+class,precision@0.25,recall@0.25,best_threshold_F1,precision@best,recall@best,threshold_for_recall_90,precision@recall_90
+helmet_on,0.89,0.91,0.39,0.94,0.89,0.28,0.89
+helmet_off,0.8,0.88,0.39,0.88,0.86,0.13,0.72
+vest_on,0.88,0.86,0.28,0.89,0.86,0.11,0.77
+vest_off,0.74,0.91,0.38,0.82,0.87,0.26,0.74
