@@ -27,7 +27,7 @@ CPPE_ID_MAP = {0: 0, 6: 1, 2: 2, 11: 3}
 
 WEIGHTS_NAME = "yolo11s_chantier_epi.pt"
 WEIGHTS_SHA256 = "dca986f8dfc3de3a1ca59e06e6d14002997ea1560f0bc514d99264f274e443d1"
-WEIGHTS_URL = None  # set this to the GitHub Release asset URL once published
+WEIGHTS_URL = "https://github.com/Karimbm-lab/yolo-ppe-reliability-study/releases/download/v1.0/yolo11s_chantier_epi.pt"
 
 CLIP_NAME = "openai/clip-vit-base-patch32"
 
